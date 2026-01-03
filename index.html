@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table and Form</title>
+</head>
+<body>
+
+<h2>List one</h2>
+
+<ul>
+    <li>Company
+        <ul>
+            <li>Management
+                <ul>
+                    <li>CEO</li>
+                    <li>CTO</li>
+                </ul>
+            </li>
+            <li>Departments
+                <ul>
+                    <li>Development
+                        <ul>
+                            <li>Frontend</li>
+                            <li>Backend</li>
+                        </ul>
+                    </li>
+                    <li>Marketing</li>
+                </ul>
+            </li>
+            <li>Services
+                <ul>
+                    <li>Web Development</li>
+                    <li>Mobile Apps</li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+</ul>
+
+<h2>List two</h2>
+
+<ul>
+    <li>Development
+        <ul>
+            <li>Frontend
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </li>
+            <li>Backend
+                <ul>
+                    <li>Node.js</li>
+                    <li>PHP</li>
+                    <li>Python</li>
+                </ul>
+            </li>
+            <li>Mobile App
+                <ul>
+                    <li>Flutter</li>
+                    <li>React Native</li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+</ul>
+<br>
+<br>
+<br>
+<br>
+<h2>FORM</h2>
+<form>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+            <th colspan="2">Employee Registration Form</th>
+        </tr>
+
+        <tr>
+            <td>Full Name</td>
+            <td><input type="text" placeholder="Enter full name"></td>
+        </tr>
+
+        <tr>
+            <td>Email</td>
+            <td><input type="email" placeholder="Enter email"></td>
+        </tr>
+
+        <tr>
+            <td>Password</td>
+            <td><input type="password" placeholder="password"></td>
+        </tr>
+
+        <tr>
+            <td>Department</td>
+            <td>
+                <select>
+                    <option>Frontend</option>
+                    <option>Backend</option>
+                    <option>Marketing</option>
+                    <option>Support</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Gender</td>
+            <td>
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+            </td>
+        </tr>
+
+        <tr>
+            <td>Skills</td>
+            <td>
+                <input type="checkbox"> HTML
+                <input type="checkbox"> CSS
+                <input type="checkbox"> JavaScript
+            </td>
+        </tr>
+
+        <tr>
+            <td>Message</td>
+            <td>
+                <textarea rows="4" cols="20"></textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
